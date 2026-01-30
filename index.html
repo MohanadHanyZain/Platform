@@ -1,11 +1,269 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>منصتي التعليمية - تعلم بذكاء</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 <body>
-    
+
+    <header>
+        <div class="logo">شعار المنصة</div>
+        <nav>
+            <ul>
+                <li><a href="#">الرئيسية</a></li>
+                <li><a href="#">المسارات</a></li>
+                <li><a href="#">من نحن</a></li>
+            </ul>
+        </nav>
+        <button  class="btn-login">تسجيل دخول</button>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content" data-aos="fade-down">
+            <h1>طريقك نحو إتقان اللغة الإنجليزية</h1>
+            <p>منصة تعليمية متكاملة تأخذك من الصفر حتى الاحتراف بأحدث الأساليب.</p>
+            <button class="cta-btn">ابدأ رحلتك الآن</button>
+        </div>
+    </section>
+
+    <section class="trust-container">
+    <div class="trust-bar">
+        <div class="trust-item">
+            <div class="icon-circle">👤</div> 
+            <div class="trust-text">
+                <span class="stat-number">+50k</span>
+                <p>طالب نشط</p>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="trust-item">
+            <div class="icon-circle">⭐</div>
+            <div class="trust-text">
+                <span class="stat-number">4.9/5</span>
+                <p>آراء المتعلمين</p>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="trust-item">
+            <div class="icon-circle">🛡️</div>
+            <div class="trust-text">
+                <span class="stat-number">100%</span>
+                <p>بيئة تعليمية آمنة</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="tracks-section">
+    <div class="section-title">
+        <h2>اختر مسارك التعليمي</h2>
+        <p>حدد مستواك وابدأ رحلة الإتقان الآن</p>
+    </div>
+
+    <div class="tracks-grid">
+        <div class="track-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="card-icon">📖</div>
+            <h3>قواعد اللغة (Grammar)</h3>
+            <p>اتقن هيكل اللغة الإنجليزية من الصفر.</p>
+            <div class="level-buttons">
+                <button class="level-btn beginner">مبتدئ</button>
+                <button class="level-btn intermediate">متوسط</button>
+                <button class="level-btn advanced">متقدم</button>
+            </div>
+        </div>
+
+        <div class="track-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="card-icon">🔤</div>
+            <h3>حصيلة الكلمات (Vocab)</h3>
+            <p>بناء ذاكرة قوية لأهم الكلمات والجمل.</p>
+            <div class="level-buttons">
+                <button class="level-btn beginner">مبتدئ</button>
+                <button class="level-btn intermediate">متوسط</button>
+                <button class="level-btn advanced">متقدم</button>
+            </div>
+        </div>
+
+        <div class="track-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="card-icon">🎧</div>
+            <h3>مهارة الاستماع (Listening)</h3>
+            <p>طور أذنيك لفهم الكلمات بلهجة أصلية.</p>
+            <div class="level-buttons">
+                <button class="level-btn beginner">مبتدئ</button>
+                <button class="level-btn intermediate">متوسط</button>
+                <button class="level-btn advanced">متقدم</button>
+            </div>
+        </div>
+
+        <div class="track-card special-card"  data-aos="fade-up" data-aos-delay="300">
+            <div class="card-icon">🎓</div>
+            <h3>الصف الثالث الثانوي</h3>
+            <p>منهجك الكامل مشروح ومبسط للدرجة النهائية.</p>
+            <div class="level-buttons">
+                <button class="level-btn full-course">عرض المنهج بالكامل</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="how-it-works-pro">
+    <div class="section-title">
+        <span class="badge-glow">خارطة الطريق</span>
+        <h2>ابدأ في 3 دقائق.. واحترف في 3 خطوات</h2>
+    </div>
+
+    <div class="journey-wrapper">
+        <div class="journey-line"></div>
+
+        <div class="step-box" data-aos="zoom-in">
+            <div class="step-icon-wrap">
+                <span class="step-digit">1</span>
+                <div class="pulse-ring"></div>
+                <div class="icon-inner">🔑</div>
+            </div>
+            <h3>افتح حسابك</h3>
+            <p>لا نطلب منك بيانات معقدة، بضغطة زر سجل وابدأ رحلتك فوراً.</p>
+        </div>
+
+        <div class="step-box" data-aos="zoom-in">
+            <div class="step-icon-wrap">
+                <span class="step-digit">2</span>
+                <div class="pulse-ring"></div>
+                <div class="icon-inner">🎯</div>
+            </div>
+            <h3>حدد هدفك</h3>
+            <p>سواء كنت طالب ثانوي أو تريد احتراف الإنجليزية، مسارك جاهز لك.</p>
+        </div>
+
+        <div class="step-box" data-aos="zoom-in">
+            <div class="step-icon-wrap">
+                <span class="step-digit">3</span>
+                <div class="pulse-ring"></div>
+                <div class="icon-inner">🏆</div>
+            </div>
+            <h3>احصد النجاح</h3>
+            <p>شاهد، تفاعل، واختبر مهاراتك حتى تحصل على شهادتك المعتمدة.</p>
+        </div>
+    </div>
+</section>
+
+<section class="features-section-pro">
+    <div class="section-title">
+        <span class="badge-glow">قوتنا</span>
+        <h2>لماذا منصتنا هي اختيارك الأفضل؟</h2>
+        <p>اكتشف ما يجعل رحلتك التعليمية معنا فريدة من نوعها.</p>
+    </div>
+
+    <div class="features-grid-pro">
+        <div class="feature-card-pro">
+            <div class="feature-header">
+                <div class="feature-icon-pro">💡</div>
+                <h3>تعلم بذكاء</h3>
+            </div>
+            <p>منهج تفاعلي يعتمد على الذكاء الاصطناعي لتحليل أدائك وتقديم توصيات مخصصة لك.</p>
+            <a href="#" class="learn-more-link">اعرف المزيد ›</a>
+        </div>
+
+        <div class="feature-card-pro">
+            <div class="feature-header">
+                <div class="feature-icon-pro">🎓</div>
+                <h3>مدرسون خبراء</h3>
+            </div>
+            <p>نخبة من أفضل معلمي اللغة الإنجليزية، بخبرة سنوات لضمان وصول المعلومة بوضوح.</p>
+            <a href="#" class="learn-more-link">اعرف المزيد ›</a>
+        </div>
+
+        <div class="feature-card-pro">
+            <div class="feature-header">
+                <div class="feature-icon-pro">🌐</div>
+                <h3>مرونة لا حدود لها</h3>
+            </div>
+            <p>ادرس في أي وقت، من أي مكان. منصتنا تعمل بسلاسة على جميع أجهزتك الذكية.</p>
+            <a href="#" class="learn-more-link">اعرف المزيد ›</a>
+        </div>
+
+        <div class="feature-card-pro">
+            <div class="feature-header">
+                <div class="feature-icon-pro">🎯</div>
+                <h3>نتائج مضمونة</h3>
+            </div>
+            <p>مناهج معتمدة وتتبع مستمر لتقدمك، لنتأكد من وصولك لأهدافك التعليمية.</p>
+            <a href="#" class="learn-more-link">اعرف المزيد ›</a>
+        </div>
+
+        <div class="feature-card-pro">
+            <div class="feature-header">
+                <div class="feature-icon-pro">💬</div>
+                <h3>مجتمع داعم</h3>
+            </div>
+            <p>انضم لآلاف الطلاب في مجتمعات نقاش تفاعلية، وشارك خبراتك وطور مهاراتك.</p>
+            <a href="#" class="learn-more-link">اعرف المزيد ›</a>
+        </div>
+
+        <div class="feature-card-pro">
+            <div class="feature-header">
+                <div class="feature-icon-pro">🎁</div>
+                <h3>مكافآت وتحديات</h3>
+            </div>
+            <p>اجعل التعلم متعة! تحديات أسبوعية ونقاط ومكافآت تحفزك على الاستمرارية.</p>
+            <a href="#" class="learn-more-link">اعرف المزيد ›</a>
+        </div>
+    </div>
+</section>
+
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-col about">
+            <div class="logo">شعار المنصة</div>
+            <p>منصة تعليمية رائدة تهدف لتمكين الطلاب من إتقان اللغة الإنجليزية بأحدث التقنيات العالمية والأساليب التفاعلية.</p>
+            <div class="social-links">
+                <a href="#" class="facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="tiktok"><i class="fab fa-tiktok"></i></a>
+                <a href="#" class="youtube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col links">
+            <h4>روابط هامة</h4>
+            <ul>
+                <li><a href="#">جميع المسارات</a></li>
+                <li><a href="#">الأسئلة الشائعة</a></li>
+                <li><a href="#">سياسة الخصوصية</a></li>
+                <li><a href="#">شروط الاستخدام</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col newsletter">
+            <h4>ابقَ على اطلاع</h4>
+            <p>اشترك لتصلك أحدث الدروس والعروض الحصرية.</p>
+            <form class="subscribe-form">
+                <input type="email" placeholder="بريدك الإلكتروني">
+                <button type="submit">اشتراك</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>جميع الحقوق محفوظة © 2026 - منصتك التعليمية</p>
+    </div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000, // مدة الحركة (ثانية واحدة)
+    once: true,     // الحركة تحدث مرة واحدة فقط أثناء النزول
+  });
+</script>
+
 </body>
 </html>
